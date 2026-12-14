@@ -1,0 +1,23 @@
+{
+  "problem": "binary-search",
+  "about": "Shared test cases. Every language's tests read this file. sorted is in increasing order with no repeats; expected is the index of target, or -1 when it is missing.",
+  "approaches": ["linear", "binary"],
+  "cases": [
+    { "name": "episode example", "sorted": [3, 9, 14, 21, 27, 35, 42, 50, 61, 77, 88], "target": 50, "expected": 7 },
+    { "name": "first item", "sorted": [3, 9, 14, 21, 27, 35, 42, 50, 61, 77, 88], "target": 3, "expected": 0 },
+    { "name": "last item", "sorted": [3, 9, 14, 21, 27, 35, 42, 50, 61, 77, 88], "target": 88, "expected": 10 },
+    { "name": "exact middle", "sorted": [3, 9, 14, 21, 27, 35, 42, 50, 61, 77, 88], "target": 35, "expected": 5 },
+    { "name": "smaller than everything", "sorted": [3, 9, 14, 21, 27, 35, 42, 50, 61, 77, 88], "target": 1, "expected": -1 },
+    { "name": "larger than everything", "sorted": [3, 9, 14, 21, 27, 35, 42, 50, 61, 77, 88], "target": 99, "expected": -1 },
+    { "name": "falls between two items", "sorted": [3, 9, 14, 21, 27, 35, 42, 50, 61, 77, 88], "target": 40, "expected": -1 },
+    { "name": "empty", "sorted": [], "target": 5, "expected": -1 },
+    { "name": "one item, found", "sorted": [7], "target": 7, "expected": 0 },
+    { "name": "one item, missing", "sorted": [7], "target": 8, "expected": -1 },
+    { "name": "two items, first", "sorted": [4, 9], "target": 4, "expected": 0 },
+    { "name": "two items, second", "sorted": [4, 9], "target": 9, "expected": 1 },
+    { "name": "two items, between", "sorted": [4, 9], "target": 6, "expected": -1 },
+    { "name": "negative numbers", "sorted": [-30, -5, 0, 12], "target": -5, "expected": 1 },
+    { "name": "32-bit maximum", "sorted": [-2147483648, 0, 2147483647], "target": 2147483647, "expected": 2 },
+    { "name": "32-bit minimum", "sorted": [-2147483648, 0, 2147483647], "target": -2147483648, "expected": 0 }
+  ]
+}
